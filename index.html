@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inmobiliaria ADL - Inicio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-logo">Inmobiliaria <span>ADL</span></a>
+        <ul class="nav-links">
+            <li><a href="pages/propiedades_venta.html">En venta</a></li>
+            <li><a href="pages/propiedades_alquiler.html">Alquiler</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Encuentra tu nueva propiedad</h1>
+            <p>Las mejores opciones de venta y alquiler en un solo lugar</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="venta">
+            <h2 class="section-title">Propiedades en venta</h2>
+            <div id="venta-container" class="properties-grid"></div>
+            <a href="pages/propiedades_venta.html" class="btn-ver-mas dark">Ver todas las propiedades en venta</a>
+        </section>
+
+        <section id="alquiler" class="section-alquiler">
+            <h2 class="section-title">Propiedades en alquiler</h2>
+            <div id="alquiler-container" class="properties-grid"></div>
+            <a href="pages/propiedades_alquiler.html" class="btn-ver-mas dark">Ver todas las propiedades en alquiler</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 <strong>Inmobiliaria ADL</strong>. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/index.js"></script>
+</body>
+</html>
